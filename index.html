@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wei Guo · 郭伟</title>
-<meta name="description" content="Wei Guo (郭伟), Ph.D. Student at Nanjing University of Science and Technology. Research interests include unsupervised machine learning and bioinformatics, particularly multi-view clustering and multi-omics cancer subtyping.">
+<title>Wei Guo</title>
+<meta name="description" content="Wei Guo (郭伟), Ph.D. Student at Nanjing University of Science and Technology. Research interests include multi-view learning and bioinformatics, including cancer subtyping and single-cell multi-omics integration.">
 <link rel="canonical" href="https://guowei1314.github.io/">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Wei Guo · 郭伟">
-<meta property="og:description" content="Ph.D. Student at Nanjing University of Science and Technology. Research interests: unsupervised machine learning and bioinformatics, particularly multi-view clustering and multi-omics cancer subtyping.">
+<meta property="og:description" content="Ph.D. Student at Nanjing University of Science and Technology. Research interests: multi-view learning and bioinformatics, including cancer subtyping and single-cell multi-omics integration.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://guowei1314.github.io/">
 <meta property="og:site_name" content="Wei Guo · 郭伟">
@@ -16,9 +16,9 @@
 <meta property="og:image:alt" content="Portrait of Wei Guo / 郭伟">
 <link id="site-favicon" rel="icon" href="assets/mark.svg?v=10" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="styles.css?v=18">
-<link rel="stylesheet" href="homepage.css?v=1">
-<script>(function(){var language='en',theme;try{language=localStorage.getItem('wei-guo-language')==='zh'?'zh':'en';theme=localStorage.getItem('wei-guo-theme')}catch(e){}document.documentElement.dataset.language=language;document.documentElement.lang=language==='zh'?'zh-CN':'en';document.documentElement.dataset.theme=theme==='light'||theme==='dark'?theme:(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
-<script src="site.js?v=17" defer>
+<link rel="stylesheet" href="homepage.css?v=5">
+<script>(function(){var language='en',theme;try{language=localStorage.getItem('wei-guo-language')==='zh'?'zh':'en';theme=localStorage.getItem('wei-guo-theme')}catch(e){}document.documentElement.dataset.language=language;document.documentElement.lang=language==='zh'?'zh-CN':'en';document.documentElement.dataset.theme=theme==='dark'?'dark':'light'})()</script>
+<script src="site.js?v=18" defer>
 </script>
 </head>
 <body>
@@ -29,17 +29,18 @@
 <header class="header">
 <div class="header-inner">
 <nav aria-label="Main navigation">
+<a href="#about"><span lang="en">Homepage</span><span lang="zh-CN">首页</span></a>
 <a href="#about" class="active" aria-current="page">
-<span lang="en">About</span>
-<span lang="zh-CN">关于</span>
+<span lang="en">About me</span>
+<span lang="zh-CN">关于我</span>
 </a>
-<a href="#research"><span lang="en">Research</span><span lang="zh-CN">研究</span></a>
-<a href="#publications"><span lang="en">Papers</span><span lang="zh-CN">论文</span></a>
+<a href="#news"><span lang="en">News</span><span lang="zh-CN">动态</span></a>
+<a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">论文</span></a>
+<a href="#projects"><span lang="en">Projects</span><span lang="zh-CN">项目</span></a>
+<a href="#journey"><span lang="en">Background</span><span lang="zh-CN">经历</span></a>
 </nav>
-<div class="language-switch" role="group" aria-label="Language / 语言">
-<button type="button" data-set-language="en" aria-pressed="true" lang="en">EN</button>
-<span aria-hidden="true">/</span>
-<button type="button" data-set-language="zh" aria-pressed="false" lang="zh-CN">中文</button>
+<div class="language-switch">
+<button type="button" id="language-toggle" aria-label="Switch to Chinese" title="Switch to Chinese">ZH</button>
 </div>
 <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark theme" title="Switch to dark theme" aria-pressed="false">
 <svg class="icon moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -53,9 +54,20 @@
 </div>
 </header>
 <main id="main" class="page">
+<aside class="profile-sidebar" aria-label="Profile">
+<img class="sidebar-portrait" src="assets/portrait-white.png?v=2" width="1085" height="1450" alt="Wei Guo" fetchpriority="high">
+<div class="sidebar-name"><span lang="en">Wei Guo</span><span lang="zh-CN">郭伟</span></div>
+<p class="sidebar-role"><span lang="en">Ph.D. Student</span><span lang="zh-CN">博士研究生</span></p>
+<ul class="sidebar-links">
+<li><a href="mailto:guowei123@email.swu.edu.cn"><svg class="sidebar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span lang="en">Email</span><span lang="zh-CN">邮箱</span></a></li>
+<li><a href="https://scholar.google.com.hk/citations?user=0Vpt_GYAAAAJ&amp;hl=zh-CN"><svg class="sidebar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5zM6 11v6c3 3 9 3 12 0v-6M22 9v8"/></svg>Google Scholar</a></li>
+<li><a href="https://github.com/guowei1314"><svg class="sidebar-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9A11.1 11.1 0 0 0 8.5 22.5c.56.1.76-.24.76-.53v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.7.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.2 3.24.92.1-.71.39-1.2.71-1.47-2.48-.28-5.08-1.24-5.08-5.5 0-1.21.43-2.2 1.14-2.98-.11-.28-.5-1.42.11-2.95 0 0 .93-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.6 1.53.22 2.67.11 2.95.71.78 1.14 1.77 1.14 2.98 0 4.27-2.61 5.21-5.1 5.49.4.35.76 1.03.76 2.08v3.09c0 .29.2.64.77.53A11.1 11.1 0 0 0 12 .9z"/></svg>GitHub</a></li>
+</ul>
+</aside>
+<div class="main-content">
 <section id="about" class="profile">
 <p class="hero-eyebrow"><span lang="en">RESEARCH · MACHINE LEARNING × BIOINFORMATICS</span><span lang="zh-CN">研究 · 机器学习 × 生物信息学</span></p>
-<h1>Wei Guo <span class="chinese-name">郭伟</span>
+<h1><span lang="en">👋 About me</span><span lang="zh-CN">👋 关于我</span>
 </h1>
 <p class="hero-statement" lang="en">Finding structure across different views of data.</p>
 <p class="hero-statement" lang="zh-CN">在不同视角的数据中寻找共同结构。</p>
@@ -80,9 +92,10 @@
 </svg>GitHub</a>
 </div>
 <div class="profile-body">
-<img class="portrait" src="assets/portrait-white.png?v=2" width="1085" height="1450" alt="Wei Guo / 郭伟" fetchpriority="high">
-<p lang="en">I study how to learn from data with multiple views, from graph-based clustering to multi-omics cancer subtyping. I am a Ph.D. student at <a href="https://www.njust.edu.cn/">Nanjing University of Science and Technology</a>, advised by <a href="https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=nd6JAW5CjnitHlhLvmFiGQ==&amp;yxsh=z70ppxVSQAs=&amp;zydm=SwsWR9zpmmw=">Prof. Quansen Sun</a>.</p>
-<p lang="zh-CN">我关注如何从多视角数据中发现结构，研究从图聚类延伸到多组学癌症分型。目前在<a href="https://www.njust.edu.cn/">南京理工大学</a>攻读博士学位，导师为<a href="https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=nd6JAW5CjnitHlhLvmFiGQ==&amp;yxsh=z70ppxVSQAs=&amp;zydm=SwsWR9zpmmw=">孙权森教授</a>。</p>
+<p lang="en">My research interests span multi-view learning and bioinformatics, including cancer subtyping and single-cell multi-omics integration. I am a Ph.D. student at <a href="https://www.njust.edu.cn/">Nanjing University of Science and Technology</a>, advised by <a href="https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=nd6JAW5CjnitHlhLvmFiGQ==&amp;yxsh=z70ppxVSQAs=&amp;zydm=SwsWR9zpmmw=">Prof. Quansen Sun</a>.</p>
+<p lang="zh-CN">我的研究兴趣涵盖多视图学习与生物信息学，包括癌症亚型分析和单细胞多组学整合等。目前在<a href="https://www.njust.edu.cn/">南京理工大学</a>攻读博士学位，导师为<a href="https://gsmis.njust.edu.cn/open/TutorInfo.aspx?dsbh=nd6JAW5CjnitHlhLvmFiGQ==&amp;yxsh=z70ppxVSQAs=&amp;zydm=SwsWR9zpmmw=">孙权森教授</a>。</p>
+<p lang="en">I received my master's degree from Southwest University in 2025, advised by <a href="http://ceie.swu.edu.cn/info/1114/4002.htm">Prof. Hangjun Che</a>.</p>
+<p lang="zh-CN">我于 2025 年获得西南大学硕士学位，导师为<a href="http://ceie.swu.edu.cn/info/1114/4002.htm">车杭骏教授</a>。</p>
 <p class="profile-invitation" lang="en">Interested in related questions or a collaboration? <a href="mailto:guowei123@email.swu.edu.cn">Get in touch ↗</a></p>
 <p class="profile-invitation" lang="zh-CN">如果你也在研究相关问题，欢迎<a href="mailto:guowei123@email.swu.edu.cn">来信交流 ↗</a></p>
 </div>
@@ -91,13 +104,14 @@
 <div class="section-heading"><h2><span lang="en">What I work on</span><span lang="zh-CN">研究方向</span></h2></div>
 <div class="research-grid">
 <article class="research-topic"><span class="topic-index">01 / LEARNING</span><h3><span lang="en">Multi-view learning</span><span lang="zh-CN">多视图学习</span></h3><p lang="en">Learning shared structure from different representations of the same data, with a focus on graph learning and clustering.</p><p lang="zh-CN">从同一数据的不同表示中学习共享结构，重点关注图学习与聚类。</p><a href="#publications" data-research-filter="clustering"><span lang="en">Explore related papers →</span><span lang="zh-CN">阅读相关论文 →</span></a></article>
-<article class="research-topic"><span class="topic-index">02 / BIOINFORMATICS</span><h3><span lang="en">Multi-omics cancer subtyping</span><span lang="zh-CN">多组学癌症分型</span></h3><p lang="en">Bringing together complementary omics data to study patient subtypes through unsupervised learning.</p><p lang="zh-CN">结合互补的组学数据，以无监督学习研究患者亚型。</p><a href="#publications" data-research-filter="multiomics"><span lang="en">Explore related papers →</span><span lang="zh-CN">阅读相关论文 →</span></a></article>
+<article class="research-topic"><span class="topic-index">02 / BIOINFORMATICS</span><h3><span lang="en">Bioinformatics</span><span lang="zh-CN">生物信息学</span></h3><p lang="en">including cancer subtyping, single-cell multi-omics integration, and related computational methods.</p><p lang="zh-CN">包括癌症亚型分析、单细胞多组学整合及相关计算方法等。</p><a href="#publications" data-research-filter="multiomics"><span lang="en">Explore related papers →</span><span lang="zh-CN">阅读相关论文 →</span></a></article>
 </div>
 </section>
 <section id="news" class="section news-section">
 <div class="section-heading">
 <div>
 <h2>
+<span class="section-emoji" aria-hidden="true">🔥</span>
 <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.15 3.85L17 8l-3.85 1.15L12 13l-1.15-3.85L7 8l3.85-1.15L12 3zM18 14l.8 2.2L21 17l-2.2.8L18 20l-.8-2.2L15 17l2.2-.8L18 14zM5 13l.65 1.85L7.5 15.5l-1.85.65L5 18l-.65-1.85-1.85-.65 1.85-.65L5 13z"/></svg>
 <span lang="en">News</span>
 <span lang="zh-CN">最新动态</span>
@@ -147,6 +161,7 @@
 <div class="section-heading">
 <div>
 <h2>
+<span class="section-emoji" aria-hidden="true">📝</span>
 <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H11v17H7.5A3.5 3.5 0 0 0 4 22V5.5zM20 5.5A3.5 3.5 0 0 0 16.5 2H13v17h3.5A3.5 3.5 0 0 1 20 22V5.5z"/></svg>
 <span lang="en">Selected Publications</span>
 <span lang="zh-CN">代表论文</span>
@@ -157,6 +172,7 @@
 <span lang="en">Google Scholar</span>
 <span lang="zh-CN">学术主页</span></a>
 </div>
+<p class="publication-note"><span lang="en">Selected publications are organized by research area. Use the filters below to explore the list.</span><span lang="zh-CN">代表论文按研究方向整理，可使用下方筛选查看。</span></p>
 <div class="publication-toolbar">
 <div class="filters" role="group" aria-label="Publication filter / 论文筛选">
 <button data-filter="all" aria-pressed="true"><span lang="en">All work</span><span lang="zh-CN">全部论文</span> <span class="filter-count">10</span></button>
@@ -182,13 +198,13 @@
 <section id="journey" class="section">
 <div class="section-heading">
 <h2>
+<span class="section-emoji" aria-hidden="true">🎓</span>
 <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9zM6 11.2V17c3.3 2.7 8.7 2.7 12 0v-5.8M22 9v7"/></svg>
 <span lang="en">Background</span>
 <span lang="zh-CN">学术背景</span>
 </h2>
 </div>
 <p class="section-hint"><span lang="en">A brief path through the places where I have studied.</span><span lang="zh-CN">一段关于求学经历的简要记录。</span></p>
-<details class="background-panel"><summary><span lang="en">View education history</span><span lang="zh-CN">查看教育经历</span><span aria-hidden="true"> ↗</span></summary>
 <div class="institutions">
 <details class="institution" id="education-njust">
 <summary>
@@ -226,11 +242,11 @@
 </dl></div>
 </details>
 </div>
-</details>
 </section>
 <section id="projects" class="section">
 <div class="section-heading">
 <h2>
+<span class="section-emoji" aria-hidden="true">💻</span>
 <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5h16v12H4zM8 7.5V5h8v2.5M4 12h16M10 12v2h4v-2"/></svg>
 <span lang="en">Research Project</span>
 <span lang="zh-CN">科研项目</span>
@@ -256,7 +272,7 @@
 <p lang="zh-CN">欢迎就研究与合作进行交流。<a href="mailto:guowei123@email.swu.edu.cn">guowei123@email.swu.edu.cn</a></p>
 </div>
 <footer>
-<span>© <span id="copyright-year">2026</span> Wei Guo · 郭伟</span>
+<span>© <span id="copyright-year">2026</span> <span lang="en">Wei Guo</span><span lang="zh-CN">郭伟</span></span>
 <a href="#about">
 <span lang="en">Back to top</span>
 <span lang="zh-CN">回到顶部</span> ↑</a>
@@ -268,6 +284,7 @@
 <figcaption id="lightbox-caption" class="sr-only"></figcaption>
 </figure>
 </dialog>
+</div>
 </main>
 </body>
 </html>

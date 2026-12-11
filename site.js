@@ -1,6 +1,6 @@
 'use strict';
 const root = document.documentElement;
-const languageButtons = [...document.querySelectorAll('[data-set-language]')];
+const languageToggle = document.getElementById('language-toggle');
 const filters = [...document.querySelectorAll('[data-filter]')];
 const papers = [...document.querySelectorAll('.paper')];
 const themeButton = document.getElementById('theme-toggle');
@@ -9,9 +9,6 @@ const lightbox = document.getElementById('image-lightbox');
 const lightboxImage = document.getElementById('lightbox-image');
 const lightboxCaption = document.getElementById('lightbox-caption');
 const lightboxClose = lightbox?.querySelector('.lightbox-close');
-const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
-let explicitTheme = false;
-try { explicitTheme = ['light', 'dark'].includes(localStorage.getItem('wei-guo-theme')); } catch (_) {}
 function announceCount() {
   const count = papers.filter(paper => !paper.hidden).length;
   document.getElementById('filter-status').textContent = root.dataset.language === 'zh' ? `显示 ${count} 篇论文` : `Showing ${count} publications`;
@@ -28,14 +25,16 @@ function setLanguage(language) {
   const lang = language === 'zh' ? 'zh' : 'en';
   root.dataset.language = lang;
   root.lang = lang === 'zh' ? 'zh-CN' : 'en';
-  languageButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.setLanguage === lang)));
-  document.title = lang === 'zh' ? '郭伟 · Wei Guo' : 'Wei Guo · 郭伟';
+  languageToggle.textContent = lang === 'zh' ? 'EN' : 'ZH';
+  languageToggle.setAttribute('aria-label', lang === 'zh' ? '切换到英文' : 'Switch to Chinese');
+  languageToggle.title = languageToggle.getAttribute('aria-label');
+  document.title = lang === 'zh' ? '郭伟' : 'Wei Guo';
   if (lightboxClose) lightboxClose.setAttribute('aria-label', lang === 'zh' ? '关闭图片预览' : 'Close image preview');
   try { localStorage.setItem('wei-guo-language', lang); } catch (_) {}
   announceCount();
   updateThemeControl();
 }
-languageButtons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.setLanguage)));
+languageToggle.addEventListener('click', () => setLanguage(root.dataset.language === 'zh' ? 'en' : 'zh'));
 setLanguage(root.dataset.language);
 filters.forEach(button => button.addEventListener('click', () => {
   const category = button.dataset.filter;
@@ -69,11 +68,7 @@ lightbox?.addEventListener('close', () => {
 themeButton.addEventListener('click', () => {
   const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
   root.dataset.theme = theme;
-  explicitTheme = true;
   try { localStorage.setItem('wei-guo-theme', theme); } catch (_) {}
   updateThemeControl();
-});
-systemTheme.addEventListener('change', event => {
-  if (!explicitTheme) { root.dataset.theme = event.matches ? 'dark' : 'light'; updateThemeControl(); }
 });
 document.getElementById('copyright-year').textContent = new Date().getFullYear();
