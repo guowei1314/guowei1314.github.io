@@ -1,7 +1,7 @@
 /* Academic homepage layout inspired by the supplied reference screenshot. */
 @media screen {
-  :root { --bg: #fff; --text: #30343a; --muted: #4d535a; --soft: #626a72; --link: #17689e; --line: #e8ebee; --faint: #f2f4f5; --hover: #f7fafc; }
-  html[data-theme=dark] { --bg: #202429; --text: #e0e4e7; --muted: #c2c9cf; --soft: #aab3bc; --link: #91c8ed; --line: #3c454d; --faint: #303840; --hover: #283139; }
+  :root { --bg: #fff; --text: #50545a; --muted: #636970; --soft: #8b9299; --link: #2877ae; --line: #e8ebee; --faint: #f2f4f5; --hover: #f7fafc; }
+  html[data-theme=dark] { --bg: #202429; --text: #d5d9dd; --muted: #b8c0c6; --soft: #929ca6; --link: #86bde5; --line: #3c454d; --faint: #303840; --hover: #283139; }
   body { background: var(--bg); font-family: Georgia, 'Times New Roman', 'Songti SC', serif; font-size: 16px; }
   .header { position: sticky; box-shadow: none; }
   .header-inner { max-width: 1440px; min-height: 70px; padding: 0 34px; justify-content: center; gap: 28px; }
@@ -23,7 +23,8 @@
   .sidebar-links a { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-size: 15px; }
   .sidebar-links a:hover { color: var(--link); }
   .sidebar-icon { width: 18px; height: 18px; flex: 0 0 18px; }
-  .main-content { min-width: 0; display: flex; flex-direction: column; }
+  .main-content { min-width: 0; display: flex; flex-direction: column; color: #292d32; }
+  html[data-theme=dark] .main-content { color: #e0e4e7; }
   .profile { order: 1; padding: 0; }
   .hero-eyebrow, .hero-statement, .profile-links, .profile-invitation { display: none !important; }
   .profile h1 { margin: 0 0 16px; padding-bottom: 11px; border-bottom: 1px solid var(--line); font-size: 28px; font-weight: 700; line-height: 1.4; letter-spacing: 0; }
@@ -40,7 +41,7 @@
   .research-topic h3, .research-topic p { display: inline; font-size: 16px; line-height: 1.72; }
   .research-topic h3 { margin: 0; font-weight: 700; letter-spacing: 0; }
   .research-topic h3::after { content: ': '; }
-  .research-topic p { color: var(--text); }
+  .research-topic p { color: inherit; }
   .news-section { order: 3; }
   #publications { order: 4; }
   #projects { order: 5; }
