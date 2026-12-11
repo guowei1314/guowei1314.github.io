@@ -1,7 +1,7 @@
 /* Academic homepage layout inspired by the supplied reference screenshot. */
 @media screen {
-  :root { --bg: #fff; --text: #50545a; --muted: #636970; --soft: #8b9299; --link: #2877ae; --line: #e8ebee; --faint: #f2f4f5; --hover: #f7fafc; }
-  html[data-theme=dark] { --bg: #202429; --text: #d5d9dd; --muted: #b8c0c6; --soft: #929ca6; --link: #86bde5; --line: #3c454d; --faint: #303840; --hover: #283139; }
+  :root { --bg: #fff; --text: #30343a; --muted: #4d535a; --soft: #626a72; --link: #17689e; --line: #e8ebee; --faint: #f2f4f5; --hover: #f7fafc; }
+  html[data-theme=dark] { --bg: #202429; --text: #e0e4e7; --muted: #c2c9cf; --soft: #aab3bc; --link: #91c8ed; --line: #3c454d; --faint: #303840; --hover: #283139; }
   body { background: var(--bg); font-family: Georgia, 'Times New Roman', 'Songti SC', serif; font-size: 16px; }
   .header { position: sticky; box-shadow: none; }
   .header-inner { max-width: 1440px; min-height: 70px; padding: 0 34px; justify-content: center; gap: 28px; }
