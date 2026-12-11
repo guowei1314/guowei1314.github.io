@@ -6,7 +6,7 @@
   .header { position: sticky; box-shadow: none; }
   .header-inner { max-width: 1440px; min-height: 70px; padding: 0 34px; justify-content: center; gap: 28px; }
   .header-inner::before { display: none; }
-  nav { display: flex; align-items: center; gap: clamp(15px, 2.2vw, 40px); overflow-x: auto; scrollbar-width: none; }
+  nav { display: flex; align-items: center; min-width: 0; gap: clamp(15px, 2.2vw, 40px); overflow-x: auto; scrollbar-width: none; }
   nav::-webkit-scrollbar { display: none; }
   nav a { padding: 20px 0; color: var(--muted); font: 600 15px/1.5 Georgia, 'Times New Roman', serif; white-space: nowrap; }
   nav a.active { color: var(--text); }
@@ -45,9 +45,10 @@
   #publications { order: 4; }
   #projects { order: 5; }
   #journey { order: 6; }
-  .footer-contact { order: 7; }
-  footer { order: 8; }
-  .image-lightbox { order: 9; }
+  .service-section { order: 7; }
+  .footer-contact { order: 8; }
+  footer { order: 9; }
+  .image-lightbox { order: 10; }
   .section { padding-top: 30px; }
   .section-heading { margin-bottom: 14px; padding-bottom: 9px; border-bottom: 1px solid var(--line); }
   .section-heading h2 { font-size: 28px; font-weight: 700; letter-spacing: 0; }
@@ -74,6 +75,8 @@
   .venue-ranks { display: inline-flex; }
   .project-entry { padding-left: 4px; }
   .institutions { border-top: 1px solid var(--line); }
+  .service-subheading { margin: 0 0 7px; font-size: 17px; }
+  .service-list { margin: 0; padding-left: 24px; line-height: 1.75; }
   .footer-contact { margin-top: 40px; }
   footer { margin-top: 28px; }
 }

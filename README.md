@@ -21,7 +21,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ## 文件结构
 
-- `index.html`：主页内容及 SEO / Open Graph 信息；中英文内容分别使用 `lang="en"` 和 `lang="zh-CN"` 标记。
+- `index.html`：主页内容、学术服务及 SEO / Open Graph 信息；中英文内容分别使用 `lang="en"` 和 `lang="zh-CN"` 标记。
 - `styles.css`：桌面端、移动端、打印以及深浅主题样式。
 - `homepage.css`：研究主题优先的首页布局与响应式样式。
 - `site.js`：一键中英文切换、主题记忆、论文筛选、图片预览和页脚年份。
