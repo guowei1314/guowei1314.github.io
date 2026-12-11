@@ -23,6 +23,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 - `index.html`：主页内容及 SEO / Open Graph 信息；中英文内容分别使用 `lang="en"` 和 `lang="zh-CN"` 标记。
 - `styles.css`：桌面端、移动端、打印以及深浅主题样式。
+- `homepage.css`：研究主题优先的首页布局与响应式样式。
 - `site.js`：中英文切换、主题记忆、论文筛选、图片预览和页脚年份。
 - `assets/portrait-white.png`：主页头像。
 - `assets/institutions/`：教育经历使用的学校标识。
@@ -30,6 +31,6 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ## 维护说明
 
-主页保留现有布局、响应式设计、中英文切换和深色模式。更新身份信息时，应同步检查页面标题、SEO / Open Graph、个人简介、Education、页脚以及本 README。
+主页以研究方向、动态和论文为主，教育经历折叠在“学术背景”中。更新身份信息时，应同步检查页面标题、SEO / Open Graph、个人简介、学术背景、页脚以及本 README。
 
 仓库根目录是 GitHub Pages 发布目录；`.nojekyll` 使 GitHub Pages 直接发布静态文件，无需运行 Jekyll 或其他构建步骤。

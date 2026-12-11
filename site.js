@@ -47,6 +47,9 @@ filters.forEach(button => button.addEventListener('click', () => {
   });
   announceCount();
 }));
+document.querySelectorAll('[data-research-filter]').forEach(link => link.addEventListener('click', () => {
+  document.querySelector(`[data-filter="${link.dataset.researchFilter}"]`)?.click();
+}));
 paperFigures.forEach(link => link.addEventListener('click', event => {
   if (!lightbox || typeof lightbox.showModal !== 'function') return;
   event.preventDefault();

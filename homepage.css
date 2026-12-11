@@ -1,0 +1,64 @@
+/* Research-first homepage presentation. The base stylesheet retains theme and print rules. */
+@media screen {
+  .page { max-width: 1080px; }
+  .header-inner { max-width: 1080px; justify-content: space-between; }
+  .header-inner::before { content: "WG / 郭伟"; margin-right: auto; font-family: var(--ui); font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--text); white-space: nowrap; }
+  .profile { padding: 72px 0 62px; border-bottom: 1px solid var(--line); }
+  .hero-eyebrow { margin-bottom: 18px; color: var(--link); font: 600 11px/1.5 var(--ui); letter-spacing: .16em; }
+  .profile h1 { font-size: clamp(48px, 7vw, 76px); letter-spacing: -.055em; line-height: 1.1; }
+  .chinese-name { font-size: .46em; letter-spacing: .04em; vertical-align: .13em; }
+  .hero-statement { max-width: 760px; margin-top: 18px; font-size: clamp(24px, 3.3vw, 36px); line-height: 1.32; letter-spacing: -.025em; color: var(--text); }
+  .profile-links { margin: 24px 0 28px; font-family: var(--ui); font-size: 13px; }
+  .profile-links > span { color: var(--line); }
+  .profile-body { max-width: 920px; }
+  .profile-body p { max-width: 680px; margin-bottom: 14px; font-size: 17px; line-height: 1.8; }
+  .profile-body .profile-invitation { margin-top: 18px; font-size: 15px; }
+  .profile-invitation a { border-bottom: 1px solid currentColor; }
+  .portrait { width: 210px; margin: -48px 0 18px 60px; border-radius: 7px; }
+  .section { padding-top: 68px; }
+  .section-heading { margin-bottom: 23px; padding-bottom: 11px; }
+  .section-heading h2 { font-size: 28px; letter-spacing: -.025em; }
+  .research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .research-topic { display: flex; flex-direction: column; min-height: 260px; padding: 28px 30px; border: 1px solid var(--line); border-radius: 9px; background: var(--hover); }
+  .topic-index { color: var(--link); font: 700 11px/1.5 var(--ui); letter-spacing: .13em; }
+  .research-topic h3 { margin: 31px 0 10px; font-size: 23px; line-height: 1.35; letter-spacing: -.025em; }
+  .research-topic p { max-width: 43ch; color: var(--muted); font-size: 15px; line-height: 1.7; }
+  .research-topic a { align-self: flex-start; margin-top: auto; padding-top: 20px; font: 600 13px/1.5 var(--ui); }
+  .news-list { max-height: 205px; }
+  .news-item { border-bottom: 1px solid var(--faint); }
+  .paper.paper--reference { padding: 17px 0; }
+  .reference-entry { font-size: 15px; line-height: 1.8; }
+  .reference-number { display: inline-block; min-width: 38px; color: var(--soft); font-family: var(--ui); font-size: 12px; }
+  .venue-ranks { display: none; }
+  #journey, #projects { padding-top: 52px; }
+  .background-panel { border: 1px solid var(--line); border-radius: 7px; }
+  .background-panel > summary { padding: 16px 20px; color: var(--link); cursor: pointer; font: 600 14px/1.5 var(--ui); list-style: none; }
+  .background-panel > summary::-webkit-details-marker { display: none; }
+  .background-panel > summary:hover { background: var(--hover); }
+  .background-panel[open] > summary { border-bottom: 1px solid var(--line); }
+  .background-panel .institutions { padding: 0 20px 20px; }
+  .section-hint { margin-bottom: 14px; }
+}
+@media screen and (max-width: 700px) {
+  .header-inner { gap: 14px; }
+  .header-inner::before { font-size: 11px; }
+  nav { gap: 13px; }
+  nav a { font-size: 12px; }
+  .profile { padding: 49px 0 48px; }
+  .portrait { width: 145px; margin: 0 0 14px 22px; }
+  .profile-body p { font-size: 16px; }
+  .research-grid { grid-template-columns: 1fr; }
+  .research-topic { min-height: 220px; padding: 24px; }
+  .research-topic h3 { margin-top: 24px; }
+  .section { padding-top: 48px; }
+}
+@media screen and (max-width: 480px) {
+  .header-inner::before { content: "WG"; }
+  nav a { padding: 14px 0; }
+  .profile h1 { font-size: 49px; }
+  .chinese-name { display: inline-block; margin-left: 5px; }
+  .hero-statement { font-size: 25px; }
+  .portrait { width: 112px; }
+  .news-item { gap: 12px; }
+  .news-item time { flex-basis: 80px; }
+}
